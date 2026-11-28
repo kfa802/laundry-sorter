@@ -1,0 +1,136 @@
+file,garment_id,class,split,borderline,description,original_file
+darks.G001_1.jpg,G001,darks,train,no,"Black western shirt, white/pink embroidery",IMG_5405.jpeg
+darks.G001_2.jpg,G001,darks,train,no,"Black western shirt, white/pink embroidery",IMG_5406.jpeg
+darks.G001_3.jpg,G001,darks,train,no,"Black western shirt, white/pink embroidery",IMG_5407.jpeg
+darks.G002_1.jpg,G002,darks,train,no,Black cargo trousers,IMG_5408.jpeg
+darks.G002_2.jpg,G002,darks,train,no,Black cargo trousers,IMG_5409.jpeg
+darks.G002_3.jpg,G002,darks,train,no,Black cargo trousers,IMG_5410.jpeg
+darks.G003_1.jpg,G003,darks,test,no,"Black polo shirt, embroidered logos",IMG_5411.jpeg
+darks.G003_2.jpg,G003,darks,test,no,"Black polo shirt, embroidered logos",IMG_5412.jpeg
+darks.G003_3.jpg,G003,darks,test,no,"Black polo shirt, embroidered logos",IMG_5413.jpeg
+darks.G004_1.jpg,G004,darks,train,no,"Navy Adidas zip hoodie, white stripes",IMG_5414.jpeg
+darks.G004_2.jpg,G004,darks,train,no,"Navy Adidas zip hoodie, white stripes",IMG_5415.jpeg
+darks.G004_3.jpg,G004,darks,train,no,"Navy Adidas zip hoodie, white stripes",IMG_5416.jpeg
+darks.G005_1.jpg,G005,darks,train,no,Dark blue jeans,IMG_5417.jpeg
+darks.G005_2.jpg,G005,darks,train,no,Dark blue jeans,IMG_5418.jpeg
+darks.G005_3.jpg,G005,darks,train,no,Dark blue jeans,IMG_5419.jpeg
+darks.G006_1.jpg,G006,darks,test,no,Black bodysuit with lace,IMG_5420.jpeg
+darks.G006_2.jpg,G006,darks,test,no,Black bodysuit with lace,IMG_5421.jpeg
+darks.G006_3.jpg,G006,darks,test,no,Black bodysuit with lace,IMG_5422.jpeg
+darks.G007_1.jpg,G007,darks,train,no,Black ribbed long-sleeve top,IMG_5423.jpeg
+darks.G007_2.jpg,G007,darks,train,no,Black ribbed long-sleeve top,IMG_5424.jpeg
+darks.G007_3.jpg,G007,darks,train,no,Black ribbed long-sleeve top,IMG_5425.jpeg
+darks.G008_1.jpg,G008,darks,train,yes,Dark grey long-sleeve top,IMG_5426.jpeg
+darks.G008_2.jpg,G008,darks,train,yes,Dark grey long-sleeve top,IMG_5427.jpeg
+darks.G008_3.jpg,G008,darks,train,yes,Dark grey long-sleeve top,IMG_5428.jpeg
+darks.G009_1.jpg,G009,darks,test,no,Black sparkly top with ties,IMG_5429.jpeg
+darks.G009_2.jpg,G009,darks,test,no,Black sparkly top with ties,IMG_5430.jpeg
+darks.G009_3.jpg,G009,darks,test,no,Black sparkly top with ties,IMG_5431.jpeg
+darks.G010_1.jpg,G010,darks,train,no,"Black sports shorts, large grey/white print",IMG_5432.jpeg
+darks.G010_2.jpg,G010,darks,train,no,"Black sports shorts, large grey/white print",IMG_5433.jpeg
+darks.G010_3.jpg,G010,darks,train,no,"Black sports shorts, large grey/white print",IMG_5434.jpeg
+darks.G011_1.jpg,G011,darks,train,no,"Navy long-sleeve top, cream print",IMG_5435.jpeg
+darks.G011_2.jpg,G011,darks,train,no,"Navy long-sleeve top, cream print",IMG_5436.jpeg
+darks.G011_3.jpg,G011,darks,train,no,"Navy long-sleeve top, cream print",IMG_5437.jpeg
+darks.G012_1.jpg,G012,darks,test,no,Black trousers,IMG_5438.jpeg
+darks.G012_2.jpg,G012,darks,test,no,Black trousers,IMG_5439.jpeg
+darks.G012_3.jpg,G012,darks,test,no,Black trousers,IMG_5440.jpeg
+darks.G013_1.jpg,G013,darks,train,no,Black top with tie straps,IMG_5441.jpeg
+darks.G013_2.jpg,G013,darks,train,no,Black top with tie straps,IMG_5442.jpeg
+darks.G013_3.jpg,G013,darks,train,no,Black top with tie straps,IMG_5443.jpeg
+darks.G014_1.jpg,G014,darks,train,yes,Olive / dark green shorts,IMG_5444.jpeg
+darks.G014_2.jpg,G014,darks,train,yes,Olive / dark green shorts,IMG_5445.jpeg
+darks.G014_3.jpg,G014,darks,train,yes,Olive / dark green shorts,IMG_5446.jpeg
+darks.G015_1.jpg,G015,darks,test,no,"Dark brown joggers, teal stripe",IMG_5447.jpeg
+darks.G015_2.jpg,G015,darks,test,no,"Dark brown joggers, teal stripe",IMG_5448.jpeg
+darks.G015_3.jpg,G015,darks,test,no,"Dark brown joggers, teal stripe",IMG_5449.jpeg
+whites.G016_1.jpg,G016,whites,train,no,"White top, small blue floral print",IMG_5453.jpeg
+whites.G016_2.jpg,G016,whites,train,no,"White top, small blue floral print",IMG_5454.jpeg
+whites.G016_3.jpg,G016,whites,train,no,"White top, small blue floral print",IMG_5455.jpeg
+whites.G017_1.jpg,G017,whites,train,yes,"White tee, large blue Italia print",IMG_5456.jpeg
+whites.G017_2.jpg,G017,whites,train,yes,"White tee, large blue Italia print",IMG_5457.jpeg
+whites.G017_3.jpg,G017,whites,train,yes,"White tee, large blue Italia print",IMG_5458.jpeg
+whites.G018_1.jpg,G018,whites,test,no,White trousers,IMG_5459.jpeg
+whites.G018_2.jpg,G018,whites,test,no,White trousers,IMG_5460.jpeg
+whites.G018_3.jpg,G018,whites,test,no,White trousers,IMG_5461.jpeg
+whites.G019_1.jpg,G019,whites,train,no,White zip jacket,IMG_5462.jpeg
+whites.G019_2.jpg,G019,whites,train,no,White zip jacket,IMG_5463.jpeg
+whites.G019_3.jpg,G019,whites,train,no,White zip jacket,IMG_5464.jpeg
+whites.G020_1.jpg,G020,whites,train,no,"White long-sleeve, red print and trim",IMG_5465.jpeg
+whites.G020_2.jpg,G020,whites,train,no,"White long-sleeve, red print and trim",IMG_5466.jpeg
+whites.G020_3.jpg,G020,whites,train,no,"White long-sleeve, red print and trim",IMG_5467.jpeg
+whites.G021_1.jpg,G021,whites,test,no,White knit jumper,IMG_5469.jpeg
+whites.G021_2.jpg,G021,whites,test,no,White knit jumper,IMG_5470.jpeg
+whites.G021_3.jpg,G021,whites,test,no,White knit jumper,IMG_5471.jpeg
+whites.G022_1.jpg,G022,whites,train,no,White top,IMG_5472.jpeg
+whites.G022_2.jpg,G022,whites,train,no,White top,IMG_5473.jpeg
+whites.G022_3.jpg,G022,whites,train,no,White top,IMG_5474.jpeg
+whites.G023_1.jpg,G023,whites,train,no,White blouse,IMG_5475.jpeg
+whites.G023_2.jpg,G023,whites,train,no,White blouse,IMG_5476.jpeg
+whites.G023_3.jpg,G023,whites,train,no,White blouse,IMG_5477.jpeg
+whites.G024_1.jpg,G024,whites,test,no,White bodysuit,IMG_5478.jpeg
+whites.G024_2.jpg,G024,whites,test,no,White bodysuit,IMG_5479.jpeg
+whites.G024_3.jpg,G024,whites,test,no,White bodysuit,IMG_5480.jpeg
+whites.G025_1.jpg,G025,whites,train,no,White top with tie,IMG_5481.jpeg
+whites.G025_2.jpg,G025,whites,train,no,White top with tie,IMG_5482.jpeg
+whites.G025_3.jpg,G025,whites,train,no,White top with tie,IMG_5483.jpeg
+whites.G026_1.jpg,G026,whites,train,no,White lace long-sleeve,IMG_5484.jpeg
+whites.G026_2.jpg,G026,whites,train,no,White lace long-sleeve,IMG_5485.jpeg
+whites.G026_3.jpg,G026,whites,train,no,White lace long-sleeve,IMG_5486.jpeg
+whites.G027_1.jpg,G027,whites,test,yes,Light heather grey zip hoodie,IMG_5487.jpeg
+whites.G027_2.jpg,G027,whites,test,yes,Light heather grey zip hoodie,IMG_5488.jpeg
+whites.G027_3.jpg,G027,whites,test,yes,Light heather grey zip hoodie,IMG_5489.jpeg
+whites.G028_1.jpg,G028,whites,train,yes,"White top, large blue flower print",IMG_5490.jpeg
+whites.G028_2.jpg,G028,whites,train,yes,"White top, large blue flower print",IMG_5491.jpeg
+whites.G028_3.jpg,G028,whites,train,yes,"White top, large blue flower print",IMG_5492.jpeg
+whites.G029_1.jpg,G029,whites,train,no,White bodysuit,IMG_5493.jpeg
+whites.G029_2.jpg,G029,whites,train,no,White bodysuit,IMG_5494.jpeg
+whites.G029_3.jpg,G029,whites,train,no,White bodysuit,IMG_5495.jpeg
+whites.G030_1.jpg,G030,whites,test,no,"White tee, print and green trim",IMG_5496.jpeg
+whites.G030_2.jpg,G030,whites,test,no,"White tee, print and green trim",IMG_5497.jpeg
+whites.G030_3.jpg,G030,whites,test,no,"White tee, print and green trim",IMG_5498.jpeg
+colours.G031_1.jpg,G031,colours,train,no,Beige / tan trousers,IMG_5499.jpeg
+colours.G031_2.jpg,G031,colours,train,no,Beige / tan trousers,IMG_5500.jpeg
+colours.G031_3.jpg,G031,colours,train,no,Beige / tan trousers,IMG_5501.jpeg
+colours.G032_1.jpg,G032,colours,train,no,"Pink tank top, red print and trim",IMG_5502.jpeg
+colours.G032_2.jpg,G032,colours,train,no,"Pink tank top, red print and trim",IMG_5503.jpeg
+colours.G032_3.jpg,G032,colours,train,no,"Pink tank top, red print and trim",IMG_5504.jpeg
+colours.G033_1.jpg,G033,colours,test,no,Orange halter top,IMG_5505.jpeg
+colours.G033_2.jpg,G033,colours,test,no,Orange halter top,IMG_5506.jpeg
+colours.G033_3.jpg,G033,colours,test,no,Orange halter top,IMG_5507.jpeg
+colours.G034_1.jpg,G034,colours,train,no,Blue-grey shorts,IMG_5508.jpeg
+colours.G034_2.jpg,G034,colours,train,no,Blue-grey shorts,IMG_5509.jpeg
+colours.G034_3.jpg,G034,colours,train,no,Blue-grey shorts,IMG_5510.jpeg
+colours.G035_1.jpg,G035,colours,train,no,Khaki / olive ribbed long-sleeve,IMG_5511.jpeg
+colours.G035_2.jpg,G035,colours,train,no,Khaki / olive ribbed long-sleeve,IMG_5512.jpeg
+colours.G035_3.jpg,G035,colours,train,no,Khaki / olive ribbed long-sleeve,IMG_5513.jpeg
+colours.G036_1.jpg,G036,colours,test,no,Pink bodysuit,IMG_5514.jpeg
+colours.G036_2.jpg,G036,colours,test,no,Pink bodysuit,IMG_5515.jpeg
+colours.G036_3.jpg,G036,colours,test,no,Pink bodysuit,IMG_5516.jpeg
+colours.G037_1.jpg,G037,colours,train,yes,Pale butter-yellow jumper,IMG_5517.jpeg
+colours.G037_2.jpg,G037,colours,train,yes,Pale butter-yellow jumper,IMG_5518.jpeg
+colours.G037_3.jpg,G037,colours,train,yes,Pale butter-yellow jumper,IMG_5519.jpeg
+colours.G038_1.jpg,G038,colours,train,no,Turquoise tee with print,IMG_5520.jpeg
+colours.G038_2.jpg,G038,colours,train,no,Turquoise tee with print,IMG_5521.jpeg
+colours.G038_3.jpg,G038,colours,train,no,Turquoise tee with print,IMG_5522.jpeg
+colours.G039_1.jpg,G039,colours,test,no,Red top with white straps,IMG_5523.jpeg
+colours.G039_2.jpg,G039,colours,test,no,Red top with white straps,IMG_5524.jpeg
+colours.G039_3.jpg,G039,colours,test,no,Red top with white straps,IMG_5525.jpeg
+colours.G040_1.jpg,G040,colours,train,yes,"Light blue and navy top, print",IMG_5526.jpeg
+colours.G040_2.jpg,G040,colours,train,yes,"Light blue and navy top, print",IMG_5527.jpeg
+colours.G040_3.jpg,G040,colours,train,yes,"Light blue and navy top, print",IMG_5528.jpeg
+colours.G041_1.jpg,G041,colours,train,yes,"Maroon / dark red jersey, gold trim",IMG_5529.jpeg
+colours.G041_2.jpg,G041,colours,train,yes,"Maroon / dark red jersey, gold trim",IMG_5530.jpeg
+colours.G041_3.jpg,G041,colours,train,yes,"Maroon / dark red jersey, gold trim",IMG_5531.jpeg
+colours.G042_1.jpg,G042,colours,test,no,Royal blue trousers,IMG_5532.jpeg
+colours.G042_2.jpg,G042,colours,test,no,Royal blue trousers,IMG_5533.jpeg
+colours.G042_3.jpg,G042,colours,test,no,Royal blue trousers,IMG_5534.jpeg
+colours.G043_1.jpg,G043,colours,train,no,Light blue top with straps,IMG_5535.jpeg
+colours.G043_2.jpg,G043,colours,train,no,Light blue top with straps,IMG_5536.jpeg
+colours.G043_3.jpg,G043,colours,train,no,Light blue top with straps,IMG_5537.jpeg
+colours.G044_1.jpg,G044,colours,train,no,"Pale yellow shirt, blue print",IMG_5538.jpeg
+colours.G044_2.jpg,G044,colours,train,no,"Pale yellow shirt, blue print",IMG_5539.jpeg
+colours.G044_3.jpg,G044,colours,train,no,"Pale yellow shirt, blue print",IMG_5540.jpeg
+colours.G045_1.jpg,G045,colours,test,yes,Very pale mint / grey shirt,IMG_5541.jpeg
+colours.G045_2.jpg,G045,colours,test,yes,Very pale mint / grey shirt,IMG_5542.jpeg
+colours.G045_3.jpg,G045,colours,test,yes,Very pale mint / grey shirt,IMG_5543.jpeg
