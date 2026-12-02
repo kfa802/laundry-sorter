@@ -1,6 +1,6 @@
 method,test accuracy,macro F1,darks recall,whites recall,colours recall,inference ms/photo,size
-E1 rule,0.467,0.433,0.13,0.87,0.4,4.2,3 thresholds
-E2 k-NN,0.911,0.908,1.0,1.0,0.73,4.9,"2880 stored values, 25 KB"
-E2 SVM,0.933,0.933,0.93,1.0,0.87,4.9,"1941 params, 18 KB"
+E1 rule,0.467,0.433,0.13,0.87,0.4,4.8,3 thresholds
+E2 k-NN,0.911,0.908,1.0,1.0,0.73,5.0,"2880 stored values, 25 KB"
+E2 SVM,0.933,0.933,0.93,1.0,0.87,5.6,"1941 params, 18 KB"
 E3 transfer (float32),0.733,0.762,0.87,0.93,0.4,"1012 (EI, Cortex-M4F)","MobileNetV2 0.35; int8 flash 546 KB, RAM 228 KB (EI estimate)"
 E3 transfer (int8),0.644,,0.67,0.73,0.53,"1012 (EI, Cortex-M4F)","flash 546 KB, RAM 228 KB (EI estimate)"

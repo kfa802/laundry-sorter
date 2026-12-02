@@ -16,3 +16,11 @@ Trained models (downloaded from Edge Impulse > Dashboard > Download block output
 - impulse1_int8.lite                  Impulse 1, no augmentation, compressed int8 model (64 %)
 - impulse2_augmentation_float32.lite  Impulse 2, with augmentation, normal model (78 %)
 - impulse2_augmentation_int8.lite     Impulse 2, with augmentation, compressed int8 model (69 %)
+
+The .lite files are the finished, trained E3 models (TensorFlow Lite format), so the results
+can be checked without training again. Training a neural network gives slightly different
+results each time, so these are the exact models behind the numbers in the report.
+To use one, load it with TensorFlow Lite, give it a photo shrunk to 96x96 color pixels,
+and it returns a score for each pile (colours, darks, whites); the highest score is the answer.
+The same models can also be tried in the browser from the public Edge Impulse project
+("Launch in browser").
